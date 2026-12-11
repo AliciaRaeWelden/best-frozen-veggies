@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neighborhood Finds · Best Frozen Veggies</title>
+<meta name="description" content="A small, observational inventory of products found near 44th & Judah.">
+<style>
+:root{--ink:#35214e;--purple:#672d91;--paper:#fffdf7;--pink:#f6d9f6}
+*{box-sizing:border-box}body{margin:0;padding:24px 12px;background:#d7bafa;background-image:radial-gradient(#fff8 1px,transparent 1.5px);background-size:27px 27px;color:var(--ink);font:16px/1.5 'Courier New',monospace}
+main{max-width:920px;margin:auto;background:var(--paper);border:3px solid #582479;box-shadow:7px 9px 0 #6c369b66}
+.bar{background:var(--purple);color:white;padding:10px 16px;font-weight:bold}.content{padding:clamp(16px,4vw,36px)}
+a{color:#762c91}h1{font-size:clamp(1.8rem,5vw,2.8rem);margin:12px 0}h2{font-size:1.15rem}
+.pill{display:inline-block;background:#fff2a4;border:1px solid #7b508d;padding:3px 9px;font-size:.8rem;font-weight:bold}
+.controls{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}.controls label{display:grid;gap:5px;font-weight:bold;font-size:.85rem}
+input,select{font:inherit;padding:10px;border:2px solid #8756a5;background:white;max-width:100%;width:220px}
+table{border-collapse:collapse;width:100%;min-width:640px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid #d9bde9;vertical-align:top}th{background:#eedbff}
+.scroll{overflow-x:auto}small,.muted{color:#675478}footer{margin-top:25px;padding-top:18px;border-top:2px dotted #d9bde9}
+</style></head>
+<body><main><div class="bar">✦ BEST FROZEN VEGGIES / NEIGHBORHOOD FINDS ✦</div><div class="content">
+<a href="./index.html">← Back to the kitchen notebook</a>
+<h1>Neighborhood Finds ♡</h1>
+<p><span class="pill">44th & Judah · San Francisco</span></p>
+<p>A personal list of products spotted in nearby stores. Availability reflects observations, not live inventory. More than one store can carry the same item.</p>
+<div class="controls">
+<label>Find an item or store<input id="search" type="search" placeholder="e.g. Diet Coke" aria-label="Search items and stores"></label>
+<label>Store<select id="store"><option value="">All stores</option></select></label>
+<label>Sort by<select id="sort"><option value="item">Item A–Z</option><option value="store">Store A–Z</option><option value="date">Most recently seen</option></select></label>
+</div>
+<p id="count" class="muted" aria-live="polite"></p>
+<div class="scroll"><table><thead><tr><th>Item</th><th>Store</th><th>Availability</th><th>Last seen</th><th>Notes</th></tr></thead><tbody id="items"></tbody></table></div>
+<h2>How entries work</h2>
+<p>Each item–store pairing gets its own entry. “Unknown” means seen, but not confirmed to be regularly stocked. Prices and other details are recorded only when observed.</p>
+<p>Products are assessed using the notebook owner's vegan criteria, which allow confectioner's glaze. Ingredient checks are product-specific and may change with reformulations.</p>
+<footer><small>Personal observations only · Not a store directory or guarantee of stock · Updated through the recipe notebook project</small></footer>
+</div></main>
+<script>
+const inventory=[
+{item:"Reese's Pieces Chocolate Cookie",size:"King Size · 2.5 oz (70 g)",store:"7-Eleven",availability:"Unknown",seen:"2026-12-10",notes:"No dairy reported from ingredient check; confectioner's glaze accepted under personal vegan criteria. Price not recorded."}
+];
+const $=id=>document.getElementById(id), stores=[...new Set(inventory.map(x=>x.store))].sort();
+for(const s of stores){const o=document.createElement('option');o.value=s;o.textContent=s;$('store').append(o)}
+function render(){
+const q=$('search').value.trim().toLowerCase(),store=$('store').value,sort=$('sort').value;
+let data=inventory.filter(x=>(!store||x.store===store)&&[x.item,x.size,x.store,x.notes].join(' ').toLowerCase().includes(q));
+data.sort((a,b)=>sort==='date'?b.seen.localeCompare(a.seen):sort==='store'?a.store.localeCompare(b.store)||a.item.localeCompare(b.item):a.item.localeCompare(b.item)||a.store.localeCompare(b.store));
+$('items').replaceChildren();
+for(const x of data){const tr=document.createElement('tr');for(const val of [x.item+' — '+x.size,x.store,x.availability,x.seen,x.notes]){const td=document.createElement('td');td.textContent=val;tr.append(td)}$('items').append(tr)}
+$('count').textContent=data.length+' of '+inventory.length+' store-item entries';
+if(!data.length){const tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=5;td.textContent='No matching finds yet.';tr.append(td);$('items').append(tr)}
+}
+for(const id of ['search','store','sort'])$(id).addEventListener(id==='search'?'input':'change',render);render();
+</script></body></html>
