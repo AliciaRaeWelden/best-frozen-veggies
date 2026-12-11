@@ -1,22 +1,37 @@
 # Pan-Browned Mixed Vegetables
 
-**Version 0.1 — tested once.** This is an early successful trial, not a fully standardized recipe.
+**Version 0.2 — two tests; second version tasted good.** Amounts and timing are not yet standardized.
 
-## Ingredients
+## Test 001 — Garlic and onion (original)
+### Ingredients
 - Frozen mixed vegetables (about 12 oz)
-- A little cooking oil (not precisely measured in the first trial)
-- Garlic powder
-- Onion powder
+- Cooking oil (amount not standardized)
+- Garlic powder and onion powder
 - Salt and pepper
-- Optional squeeze of lemon or splash of vinegar to finish (not yet standardized)
+- Lemon juice or vinegar
 
-## Method
-1. Add the frozen vegetables to a wide, dry skillet over medium to medium-high heat. Cook uncovered, stirring occasionally, until most of the released moisture evaporates.
-2. Add a little oil and continue cooking, stirring occasionally, until the vegetables develop a bit of color.
-3. Season with garlic powder, onion powder, salt, and pepper to taste.
-4. Optionally finish with a little lemon juice or vinegar. Taste and adjust.
+### Method
+1. Add frozen vegetables to a wide, dry skillet over medium to medium-high heat. Cook uncovered, stirring occasionally, until most released moisture evaporates.
+2. Add a little oil and continue cooking, stirring occasionally.
+3. Season with garlic powder, onion powder, salt, and pepper.
+4. Finish with lemon juice or vinegar.
 
-## Notes from the first trial
-The mixed-vegetable skillet came out well. Cooking off the moisture first was useful for the texture, though the flavor could be more prominent.
+**Result:** Good texture, but flavor was bland even with acid.
 
-**Next experiment:** Measure the oil and seasonings and compare different finishing acids. Quantities and timing are deliberately provisional until repeated testing.
+## Test 002 — Sesame, rice vinegar & furikake (promising)
+### Ingredients used
+- Frozen mixed vegetables (quantity not recorded for this test)
+- Sesame oil (quantity not recorded)
+- Rice vinegar (quantity not recorded)
+- Garlic powder (quantity not recorded)
+- Furikake, as a topping (quantity and brand not recorded)
+
+### Method
+The exact cooking sequence and timing were not recorded. The test used the ingredients above; do not assume the original method was followed without confirming.
+
+**Result (December 10, 2026):** User reported that this version came out well.
+
+**Working lesson:** A more assertive flavor combination may improve the original skillet vegetables without needing a more complicated recipe. This is a hypothesis, not a controlled comparison.
+
+### Next test
+Measure the vegetable quantity, sesame oil, rice vinegar, garlic powder and furikake. Record cooking time, when the seasonings are added, and whether the texture remains good. Check furikake ingredients if preparing for a vegan audience; blends vary.
