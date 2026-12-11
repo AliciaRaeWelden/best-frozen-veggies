@@ -33,7 +33,10 @@ table{border-collapse:collapse;width:100%;min-width:640px}th,td{text-align:left;
 </div></main>
 <script>
 const inventory=[
-{item:"Reese's Pieces Chocolate Cookie",size:"King Size · 2.5 oz (70 g)",store:"7-Eleven",availability:"Unknown",seen:"2026-12-10",notes:"No dairy reported from ingredient check; confectioner's glaze accepted under personal vegan criteria. Price not recorded."}
+{item:"Reese's Pieces Chocolate Cookie",size:"King Size · 2.5 oz (70 g)",store:"7-Eleven",availability:"Unknown",seen:"2026-12-10",notes:"No dairy reported from ingredient check; confectioner's glaze accepted under personal vegan criteria. Price not recorded."},
+{item:"Diet Coke",size:"Not recorded",store:"7-Eleven",availability:"Unknown",seen:"2026-12-10",notes:"Observed by user; package size and price not recorded."},
+{item:"Diet Coke",size:"Not recorded",store:"Bodega across from 7-Eleven",availability:"Unknown",seen:"2026-12-10",notes:"Store name unconfirmed; across the street from 7-Eleven near 44th & Judah. Package size and price not recorded."},
+{item:"Diet Coke",size:"Not recorded",store:"Store next to laundromat near Pitts Pub",availability:"Unknown",seen:"2026-12-10",notes:"Store name unconfirmed; near Pitts Pub. Package size and price not recorded."}
 ];
 const $=id=>document.getElementById(id), stores=[...new Set(inventory.map(x=>x.store))].sort();
 for(const s of stores){const o=document.createElement('option');o.value=s;o.textContent=s;$('store').append(o)}
