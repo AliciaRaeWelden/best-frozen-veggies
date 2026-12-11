@@ -27,11 +27,11 @@
 - Furikake, as a topping (quantity and brand not recorded)
 
 ### Method
-The exact cooking sequence and timing were not recorded. The test used the ingredients above; do not assume the original method was followed without confirming.
+The same beginning as Test 001 was used: frozen vegetables were cooked in a wide, dry skillet first to evaporate moisture, before adding oil. The subsequent sequence, amounts and exact timing were not recorded.
 
 **Result (December 10, 2026):** User reported that this version came out well.
 
 **Working lesson:** A more assertive flavor combination may improve the original skillet vegetables without needing a more complicated recipe. This is a hypothesis, not a controlled comparison.
 
 ### Next test
-Measure the vegetable quantity, sesame oil, rice vinegar, garlic powder and furikake. Record cooking time, when the seasonings are added, and whether the texture remains good. Check furikake ingredients if preparing for a vegan audience; blends vary.
+Measure the vegetable quantity, sesame oil, rice vinegar, garlic powder and furikake. Record cooking time, when the sesame oil and other seasonings are added, and whether the texture remains good. Check furikake ingredients if preparing for a vegan audience; blends vary.
